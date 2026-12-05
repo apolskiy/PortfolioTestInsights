@@ -4,3 +4,5 @@
 {"artifact_id": 15542499933, "created_at": "2026-12-01T21:59:44Z", "name": "mqc-reports-system-none-replay-ubuntu-26.04", "repo": "apolskiy/AP-Harness-QC", "results": 24, "run_id": 46754229881}
 {"artifact_id": 15787297284, "created_at": "2026-12-03T23:58:25Z", "name": "mqc-reports-system-none-replay-ubuntu-26.04", "repo": "apolskiy/AP-Harness-QC", "results": 24, "run_id": 47231592976}
 {"artifact_id": 15786492415, "created_at": "2026-12-03T23:57:27Z", "name": "mqc-reports-unit-none-replay-ubuntu-26.04", "repo": "apolskiy/AP-Harness-QC", "results": 1225, "run_id": 47231592976}
+{"artifact_id": 15810731312, "created_at": "2026-12-04T04:47:50Z", "name": "mqc-reports-system-none-replay-ubuntu-26.04", "repo": "apolskiy/AP-Harness-QC", "results": 24, "run_id": 47268589087}
+{"artifact_id": 15809878322, "created_at": "2026-12-04T04:46:35Z", "name": "mqc-reports-unit-none-replay-ubuntu-26.04", "repo": "apolskiy/AP-Harness-QC", "results": 1230, "run_id": 47268589087}

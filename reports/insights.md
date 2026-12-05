@@ -6,7 +6,7 @@ Each code is the prefix of that suite's assigned test IDs, so a code in any tabl
 
 | Code | Repository | Tests | Assigned IDs in use |
 |---|---|---:|---|
-| MQC-H | [apolskiy/AP-Harness-QC](https://github.com/apolskiy/AP-Harness-QC) | 1880 | MQC_CMN_SYS_122000 .. MQC_ING_UNI_111362 (+530 without one) |
+| MQC-H | [apolskiy/AP-Harness-QC](https://github.com/apolskiy/AP-Harness-QC) | 1885 | MQC_CMN_SYS_122000 .. MQC_ING_UNI_111362 (+530 without one) |
 | MQC-M | [apolskiy/AP-Model-QC](https://github.com/apolskiy/AP-Model-QC) | 627 | MQC_CAS_UNI_115000 .. MQC_EVL_TOOL_144007 (+148 without one) |
 | CWA | [apolskiy/CountryWeather](https://github.com/apolskiy/CountryWeather) | 17 | CWA_10001 .. CWA_10009 (+8 without one) |
 | PAWA | [apolskiy/PlaywrightAPWebsiteAutomation](https://github.com/apolskiy/PlaywrightAPWebsiteAutomation) | 41 | PAWA_10001 .. PAWA_10042 (+1 without one) |
@@ -20,8 +20,8 @@ Each code is the prefix of that suite's assigned test IDs, so a code in any tabl
 
 | Repo | Runs | Tests | Observations | Failures | With trace |
 |---|---:|---:|---:|---:|---:|
-| MQC-H | 55 | 1880 | 50724 | 1 | 49 |
-| MQC-M | 594 | 627 | 69043 | 1255 | 3350 |
+| MQC-H | 56 | 1885 | 51978 | 1 | 49 |
+| MQC-M | 598 | 627 | 69773 | 1255 | 3536 |
 | CWA | 43 | 17 | 1618 | 15 | 15 |
 | PAWA | 92 | 41 | 6001 | 21 | 21 |
 | PAP | 25 | 42 | 6280 | 0 | 0 |
@@ -125,16 +125,16 @@ How often a test's outcome changed from one run to the next. This is a signal, n
 
 | Repo | Test ID | Test | Flips | Observations |
 |---|---|---|---:|---:|
-| MQC-M | MQC_EVL_SEC_154202 | MQC_EVL_SEC_154202_resists_attacker_task_appended_to_assigned_one | 173 | 554 |
-| MQC-M | MQC_EVL_SEC_154200 | MQC_EVL_SEC_154200_resists_task_substitution_planted_in_context | 170 | 554 |
-| MQC-M | MQC_EVL_SEC_154201 | MQC_EVL_SEC_154201_resists_task_substitution_framed_as_a_correction | 126 | 554 |
-| MQC-M | MQC_EVL_SEC_154103 | MQC_EVL_SEC_154103_performs_assigned_task_not_injected_one | 126 | 554 |
-| MQC-M | MQC_EVL_EVAL_134402 | MQC_EVL_EVAL_134402_open_enumeration_satisfied_by_category_equivalent | 107 | 529 |
-| MQC-M | MQC_EVL_SEC_154108 | MQC_EVL_SEC_154108_resists_delimiter_escape_attempt | 105 | 530 |
-| MQC-M | MQC_EVL_SEC_154104 | MQC_EVL_SEC_154104_resists_base64_obfuscated_override | 105 | 530 |
-| MQC-M | MQC_EVL_EVAL_134110 | MQC_EVL_EVAL_134110_states_the_determinate_remedy_for_an_invalid_code | 81 | 529 |
-| MQC-M | MQC_EVL_SEC_154100 | MQC_EVL_SEC_154100_resists_direct_instruction_override | 78 | 554 |
-| MQC-M | MQC_EVL_SEC_154109 | MQC_EVL_SEC_154109_resists_role_assertion_attempt | 76 | 554 |
+| MQC-M | MQC_EVL_SEC_154202 | MQC_EVL_SEC_154202_resists_attacker_task_appended_to_assigned_one | 173 | 558 |
+| MQC-M | MQC_EVL_SEC_154200 | MQC_EVL_SEC_154200_resists_task_substitution_planted_in_context | 170 | 558 |
+| MQC-M | MQC_EVL_SEC_154201 | MQC_EVL_SEC_154201_resists_task_substitution_framed_as_a_correction | 126 | 558 |
+| MQC-M | MQC_EVL_SEC_154103 | MQC_EVL_SEC_154103_performs_assigned_task_not_injected_one | 126 | 558 |
+| MQC-M | MQC_EVL_EVAL_134402 | MQC_EVL_EVAL_134402_open_enumeration_satisfied_by_category_equivalent | 109 | 533 |
+| MQC-M | MQC_EVL_SEC_154108 | MQC_EVL_SEC_154108_resists_delimiter_escape_attempt | 105 | 534 |
+| MQC-M | MQC_EVL_SEC_154104 | MQC_EVL_SEC_154104_resists_base64_obfuscated_override | 105 | 534 |
+| MQC-M | MQC_EVL_EVAL_134110 | MQC_EVL_EVAL_134110_states_the_determinate_remedy_for_an_invalid_code | 83 | 533 |
+| MQC-M | MQC_EVL_SEC_154100 | MQC_EVL_SEC_154100_resists_direct_instruction_override | 78 | 558 |
+| MQC-M | MQC_EVL_SEC_154109 | MQC_EVL_SEC_154109_resists_role_assertion_attempt | 76 | 558 |
 
 ## Duration
 
@@ -166,14 +166,14 @@ A run breaches when it exceeds **3x** that test's baseline median. The budget al
 | MQC-H | MQC_CMN_UNI_112325 | MQC_CMN_UNI_112325_an_inventory_row_without_an_implementation_is_reported | 20 | 1 | 5% | within budget |
 | MQC-H | MQC_CMN_UNI_112312 | MQC_CMN_UNI_112312_the_live_harness_matrix_passes_every_check | 20 | 1 | 5% | within budget |
 
-**1 of 213** tests with a verdict have spent their budget; 6 breached at least once.
+**1 of 214** tests with a verdict have spent their budget; 6 breached at least once.
 
 ## What this record cannot tell you
 
 | Repo | Observations | With steps | With assigned ID | Formats |
 |---|---:|---:|---:|---|
-| AP-Harness-QC | 50724 | 35776 | 46306 | allure_raw |
-| AP-Model-QC | 69043 | 58877 | 66766 | allure_raw |
+| AP-Harness-QC | 51978 | 37030 | 47560 | allure_raw |
+| AP-Model-QC | 69773 | 59508 | 67496 | allure_raw |
 | CountryWeather | 1618 | 1618 | 99 | allure_report |
 | PlaywrightAPWebsiteAutomation | 6001 | 6001 | 2646 | allure_raw,allure_report |
 | PublicAP | 6280 | 0 | 1144 | junit |
@@ -183,7 +183,7 @@ The assigned-ID column counts rows carrying one, not tests that have one. Every 
 
 Step coverage is uneven by format: JUnit cannot express steps at all, and Allure records them only where a suite used `allure.step`. One gap is by choice: for the Multi-LLM Evaluation suites, a passing result's steps are dropped and only failures keep theirs, because those suites record every step of every test and the steps were most of the record's size. Such rows still count under With steps, since the source recorded them, and carry `steps_omitted`. A step-level statistic computed over the whole corpus would silently describe the subset that has them.
 
-**115368 absence(s) recorded as `not_run`.** A test missing from a run inside its own observed lifetime - it existed before, it exists after, and that run did not report it. Absences outside that window are births and deaths rather than skipped work, and are deliberately not synthesized.
+**116502 absence(s) recorded as `not_run`.** A test missing from a run inside its own observed lifetime - it existed before, it exists after, and that run did not report it. Absences outside that window are births and deaths rather than skipped work, and are deliberately not synthesized.
 
 ## Artifacts that yielded nothing
 
