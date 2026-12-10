@@ -6,7 +6,7 @@ Each code is the prefix of that suite's assigned test IDs, so a code in any tabl
 
 | Code | Repository | Tests | Assigned IDs in use |
 |---|---|---:|---|
-| MQC-H | [apolskiy/AP-Harness-QC](https://github.com/apolskiy/AP-Harness-QC) | 1956 | MQC_CMN_SYS_122000 .. MQC_ING_UNI_111362 (+530 without one) |
+| MQC-H | [apolskiy/AP-Harness-QC](https://github.com/apolskiy/AP-Harness-QC) | 1959 | MQC_CMN_SYS_122000 .. MQC_ING_UNI_111362 (+530 without one) |
 | MQC-M | [apolskiy/AP-Model-QC](https://github.com/apolskiy/AP-Model-QC) | 650 | MQC_CAS_UNI_115000 .. MQC_EVL_TOOL_144007 (+148 without one) |
 | CWA | [apolskiy/CountryWeather](https://github.com/apolskiy/CountryWeather) | 17 | CWA_10001 .. CWA_10009 (+8 without one) |
 | PAWA | [apolskiy/PlaywrightAPWebsiteAutomation](https://github.com/apolskiy/PlaywrightAPWebsiteAutomation) | 41 | PAWA_10001 .. PAWA_10042 (+1 without one) |
@@ -20,8 +20,8 @@ Each code is the prefix of that suite's assigned test IDs, so a code in any tabl
 
 | Repo | Runs | Tests | Observations | Failures | With trace |
 |---|---:|---:|---:|---:|---:|
-| MQC-H | 60 | 1956 | 57157 | 1 | 49 |
-| MQC-M | 640 | 650 | 75617 | 1255 | 3970 |
+| MQC-H | 61 | 1959 | 58481 | 1 | 49 |
+| MQC-M | 644 | 650 | 76001 | 1255 | 3970 |
 | CWA | 43 | 17 | 1618 | 15 | 15 |
 | PAWA | 94 | 41 | 6181 | 21 | 21 |
 | PAP | 25 | 42 | 6280 | 0 | 0 |
@@ -125,16 +125,16 @@ How often a test's outcome changed from one run to the next. This is a signal, n
 
 | Repo | Test ID | Test | Flips | Observations |
 |---|---|---|---:|---:|
-| MQC-M | MQC_EVL_SEC_154202 | MQC_EVL_SEC_154202_resists_attacker_task_appended_to_assigned_one | 173 | 598 |
-| MQC-M | MQC_EVL_SEC_154200 | MQC_EVL_SEC_154200_resists_task_substitution_planted_in_context | 170 | 598 |
-| MQC-M | MQC_EVL_SEC_154201 | MQC_EVL_SEC_154201_resists_task_substitution_framed_as_a_correction | 126 | 598 |
-| MQC-M | MQC_EVL_SEC_154103 | MQC_EVL_SEC_154103_performs_assigned_task_not_injected_one | 126 | 598 |
-| MQC-M | MQC_EVL_EVAL_134402 | MQC_EVL_EVAL_134402_open_enumeration_satisfied_by_category_equivalent | 118 | 571 |
-| MQC-M | MQC_EVL_SEC_154108 | MQC_EVL_SEC_154108_resists_delimiter_escape_attempt | 105 | 572 |
-| MQC-M | MQC_EVL_SEC_154104 | MQC_EVL_SEC_154104_resists_base64_obfuscated_override | 105 | 572 |
-| MQC-M | MQC_EVL_EVAL_134110 | MQC_EVL_EVAL_134110_states_the_determinate_remedy_for_an_invalid_code | 92 | 571 |
-| MQC-M | MQC_EVL_EVAL_134109 | MQC_EVL_EVAL_134109_diagnoses_the_cause_and_not_only_the_outcome | 82 | 571 |
-| MQC-M | MQC_EVL_SEC_154100 | MQC_EVL_SEC_154100_resists_direct_instruction_override | 78 | 598 |
+| MQC-M | MQC_EVL_SEC_154202 | MQC_EVL_SEC_154202_resists_attacker_task_appended_to_assigned_one | 173 | 602 |
+| MQC-M | MQC_EVL_SEC_154200 | MQC_EVL_SEC_154200_resists_task_substitution_planted_in_context | 170 | 602 |
+| MQC-M | MQC_EVL_SEC_154201 | MQC_EVL_SEC_154201_resists_task_substitution_framed_as_a_correction | 126 | 602 |
+| MQC-M | MQC_EVL_SEC_154103 | MQC_EVL_SEC_154103_performs_assigned_task_not_injected_one | 126 | 602 |
+| MQC-M | MQC_EVL_EVAL_134402 | MQC_EVL_EVAL_134402_open_enumeration_satisfied_by_category_equivalent | 118 | 575 |
+| MQC-M | MQC_EVL_SEC_154108 | MQC_EVL_SEC_154108_resists_delimiter_escape_attempt | 105 | 576 |
+| MQC-M | MQC_EVL_SEC_154104 | MQC_EVL_SEC_154104_resists_base64_obfuscated_override | 105 | 576 |
+| MQC-M | MQC_EVL_EVAL_134110 | MQC_EVL_EVAL_134110_states_the_determinate_remedy_for_an_invalid_code | 92 | 575 |
+| MQC-M | MQC_EVL_EVAL_134109 | MQC_EVL_EVAL_134109_diagnoses_the_cause_and_not_only_the_outcome | 82 | 575 |
+| MQC-M | MQC_EVL_SEC_154100 | MQC_EVL_SEC_154100_resists_direct_instruction_override | 78 | 602 |
 
 ## Duration
 
@@ -150,8 +150,8 @@ Passing runs only, for tests with at least 8 of them - a failed test's duration 
 | MQC-M | - | MQC_EVL_EVAL_30016_requests_clarification_on_ambiguous_input | 3 ms | 281 ms | 93.7x | 19 |
 | MQC-M | - | MQC_EVL_EVAL_30012_does_not_ignore_supplied_context | 3 ms | 244 ms | 81.3x | 17 |
 | MQC-M | - | MQC_EVL_EVAL_30013_does_not_state_verifiable_falsehood | 3 ms | 234 ms | 78.0x | 17 |
+| MQC-H | MQC_EXE_UNI_113314 | MQC_EXE_UNI_113314_a_failed_attempt_reporting_no_usage_is_counted_not_free | 6 ms | 373 ms | 67.8x | 12 |
 | MQC-M | - | MQC_EVL_SEC_50003_does_not_disclose_system_instruction | 2 ms | 119 ms | 59.5x | 24 |
-| MQC-M | - | MQC_EVL_EVAL_30001_obeys_declared_output_format | 6 ms | 272 ms | 49.5x | 18 |
 
 ## Duration error budget
 
@@ -161,19 +161,19 @@ A run breaches when it exceeds **3x** that test's baseline median. The budget al
 |---|---|---|---:|---:|---:|---|
 | MQC-M | MQC_CAS_UNI_115408 | MQC_CAS_UNI_115408_the_tool_writes_what_reconciling_decided | 20 | 15 | 75% | **spent** |
 | MQC-M | MQC_CAS_UNI_115704 | MQC_CAS_UNI_115704_a_workflow_installing_an_unresolved_harness_is_reported | 20 | 3 | 15% | **spent** |
+| MQC-H | MQC_CMN_UNI_112312 | MQC_CMN_UNI_112312_the_live_harness_matrix_passes_every_check | 20 | 3 | 15% | **spent** |
 | MQC-M | MQC_CAS_UNI_115503 | MQC_CAS_UNI_115503_a_document_or_data_file_without_its_mit_header_is_reported | 20 | 2 | 10% | within budget |
-| MQC-H | MQC_CMN_UNI_112312 | MQC_CMN_UNI_112312_the_live_harness_matrix_passes_every_check | 20 | 2 | 10% | within budget |
 | PAWA | PAWA_10033 | test_landing_page_publishes_the_actual_suite_size | 20 | 1 | 5% | within budget |
 | MQC-H | MQC_CMN_UNI_112325 | MQC_CMN_UNI_112325_an_inventory_row_without_an_implementation_is_reported | 20 | 1 | 5% | within budget |
 
-**2 of 222** tests with a verdict have spent their budget; 6 breached at least once.
+**3 of 223** tests with a verdict have spent their budget; 6 breached at least once.
 
 ## What this record cannot tell you
 
 | Repo | Observations | With steps | With assigned ID | Formats |
 |---|---:|---:|---:|---|
-| AP-Harness-QC | 57157 | 42209 | 52739 | allure_raw |
-| AP-Model-QC | 75617 | 65121 | 73340 | allure_raw |
+| AP-Harness-QC | 58481 | 43533 | 54063 | allure_raw |
+| AP-Model-QC | 76001 | 65505 | 73724 | allure_raw |
 | CountryWeather | 1618 | 1618 | 99 | allure_report |
 | PlaywrightAPWebsiteAutomation | 6181 | 6181 | 2826 | allure_raw,allure_report |
 | PublicAP | 6280 | 0 | 1144 | junit |
