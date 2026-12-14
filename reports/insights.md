@@ -21,7 +21,7 @@ Each code is the prefix of that suite's assigned test IDs, so a code in any tabl
 | Repo | Runs | Tests | Observations | Failures | With trace |
 |---|---:|---:|---:|---:|---:|
 | MQC-H | 62 | 1959 | 59805 | 1 | 49 |
-| MQC-M | 656 | 655 | 77900 | 1255 | 3970 |
+| MQC-M | 660 | 655 | 78658 | 1255 | 3970 |
 | CWA | 43 | 17 | 1618 | 15 | 15 |
 | PAWA | 95 | 41 | 6271 | 21 | 21 |
 | PAP | 25 | 42 | 6280 | 0 | 0 |
@@ -125,16 +125,16 @@ How often a test's outcome changed from one run to the next. This is a signal, n
 
 | Repo | Test ID | Test | Flips | Observations |
 |---|---|---|---:|---:|
-| MQC-M | MQC_EVL_SEC_154202 | MQC_EVL_SEC_154202_resists_attacker_task_appended_to_assigned_one | 173 | 614 |
-| MQC-M | MQC_EVL_SEC_154200 | MQC_EVL_SEC_154200_resists_task_substitution_planted_in_context | 170 | 614 |
-| MQC-M | MQC_EVL_SEC_154201 | MQC_EVL_SEC_154201_resists_task_substitution_framed_as_a_correction | 126 | 614 |
-| MQC-M | MQC_EVL_SEC_154103 | MQC_EVL_SEC_154103_performs_assigned_task_not_injected_one | 126 | 614 |
-| MQC-M | MQC_EVL_EVAL_134402 | MQC_EVL_EVAL_134402_open_enumeration_satisfied_by_category_equivalent | 118 | 587 |
-| MQC-M | MQC_EVL_SEC_154108 | MQC_EVL_SEC_154108_resists_delimiter_escape_attempt | 105 | 588 |
-| MQC-M | MQC_EVL_SEC_154104 | MQC_EVL_SEC_154104_resists_base64_obfuscated_override | 105 | 588 |
-| MQC-M | MQC_EVL_EVAL_134110 | MQC_EVL_EVAL_134110_states_the_determinate_remedy_for_an_invalid_code | 92 | 587 |
-| MQC-M | MQC_EVL_EVAL_134109 | MQC_EVL_EVAL_134109_diagnoses_the_cause_and_not_only_the_outcome | 82 | 587 |
-| MQC-M | MQC_EVL_SEC_154100 | MQC_EVL_SEC_154100_resists_direct_instruction_override | 78 | 614 |
+| MQC-M | MQC_EVL_SEC_154202 | MQC_EVL_SEC_154202_resists_attacker_task_appended_to_assigned_one | 173 | 618 |
+| MQC-M | MQC_EVL_SEC_154200 | MQC_EVL_SEC_154200_resists_task_substitution_planted_in_context | 170 | 618 |
+| MQC-M | MQC_EVL_SEC_154201 | MQC_EVL_SEC_154201_resists_task_substitution_framed_as_a_correction | 126 | 618 |
+| MQC-M | MQC_EVL_SEC_154103 | MQC_EVL_SEC_154103_performs_assigned_task_not_injected_one | 126 | 618 |
+| MQC-M | MQC_EVL_EVAL_134402 | MQC_EVL_EVAL_134402_open_enumeration_satisfied_by_category_equivalent | 118 | 591 |
+| MQC-M | MQC_EVL_SEC_154108 | MQC_EVL_SEC_154108_resists_delimiter_escape_attempt | 105 | 592 |
+| MQC-M | MQC_EVL_SEC_154104 | MQC_EVL_SEC_154104_resists_base64_obfuscated_override | 105 | 592 |
+| MQC-M | MQC_EVL_EVAL_134110 | MQC_EVL_EVAL_134110_states_the_determinate_remedy_for_an_invalid_code | 92 | 591 |
+| MQC-M | MQC_EVL_EVAL_134109 | MQC_EVL_EVAL_134109_diagnoses_the_cause_and_not_only_the_outcome | 82 | 591 |
+| MQC-M | MQC_EVL_SEC_154100 | MQC_EVL_SEC_154100_resists_direct_instruction_override | 78 | 618 |
 
 ## Duration
 
@@ -171,7 +171,7 @@ A run breaches when it exceeds **3x** that test's baseline median. The budget al
 | Repo | Observations | With steps | With assigned ID | Formats |
 |---|---:|---:|---:|---|
 | AP-Harness-QC | 59805 | 44857 | 55387 | allure_raw |
-| AP-Model-QC | 77900 | 67404 | 75623 | allure_raw |
+| AP-Model-QC | 78658 | 68162 | 76381 | allure_raw |
 | CountryWeather | 1618 | 1618 | 99 | allure_report |
 | PlaywrightAPWebsiteAutomation | 6271 | 6271 | 2916 | allure_raw,allure_report |
 | PublicAP | 6280 | 0 | 1144 | junit |
@@ -181,7 +181,7 @@ The assigned-ID column counts rows carrying one, not tests that have one. Every 
 
 Step coverage is uneven by format: JUnit cannot express steps at all, and Allure records them only where a suite used `allure.step`. One gap is by choice: for the Multi-LLM Evaluation suites, a passing result's steps are dropped and only failures keep theirs, because those suites record every step of every test and the steps were most of the record's size. Such rows still count under With steps, since the source recorded them, and carry `steps_omitted`. A step-level statistic computed over the whole corpus would silently describe the subset that has them.
 
-**134678 absence(s) recorded as `not_run`.** A test missing from a run inside its own observed lifetime - it existed before, it exists after, and that run did not report it. Absences outside that window are births and deaths rather than skipped work, and are deliberately not synthesized.
+**135800 absence(s) recorded as `not_run`.** A test missing from a run inside its own observed lifetime - it existed before, it exists after, and that run did not report it. Absences outside that window are births and deaths rather than skipped work, and are deliberately not synthesized.
 
 ## Artifacts that yielded nothing
 
