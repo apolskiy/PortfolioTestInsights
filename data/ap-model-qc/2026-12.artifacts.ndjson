@@ -399,3 +399,16 @@
 {"artifact_id": 17513673298, "created_at": "2026-12-22T05:24:44Z", "name": "mqc-reports-cases-p0-replay-openai-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 20, "run_id": 50979878628}
 {"artifact_id": 17513304031, "created_at": "2026-12-22T05:24:39Z", "name": "mqc-reports-cases-p0-replay-gemini-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 20, "run_id": 50979878504}
 {"artifact_id": 17513249975, "created_at": "2026-12-22T05:26:34Z", "name": "mqc-reports-cases-p1-replay-gemini-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 6, "run_id": 50979878504}
+{"artifact_id": 17594945316, "created_at": "2026-12-22T21:00:42Z", "name": "mqc-reports-cases-preconditions-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 375, "run_id": 51167773356}
+{"artifact_id": 17594910143, "created_at": "2026-12-22T21:02:36Z", "name": "mqc-reports-cases-p1-replay-claude-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 6, "run_id": 51167773465}
+{"artifact_id": 17594751574, "created_at": "2026-12-22T21:03:55Z", "name": "mqc-reports-cases-p2_p4-replay-openai-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 70, "run_id": 51167773099}
+{"artifact_id": 17594726247, "created_at": "2026-12-22T21:02:22Z", "name": "mqc-reports-cases-p1-replay-gemini-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 6, "run_id": 51167773594}
+{"artifact_id": 17594636855, "created_at": "2026-12-22T21:04:08Z", "name": "mqc-reports-cases-p2_p4-replay-claude-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 70, "run_id": 51167773465}
+{"artifact_id": 17594631341, "created_at": "2026-12-22T21:02:11Z", "name": "mqc-reports-cases-p1-replay-openai-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 6, "run_id": 51167773099}
+{"artifact_id": 17594560406, "created_at": "2026-12-22T21:01:40Z", "name": "mqc-reports-cases-p0-replay-claude-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 20, "run_id": 51167773465}
+{"artifact_id": 17594137561, "created_at": "2026-12-22T21:01:12Z", "name": "mqc-reports-cases-p0-replay-gemini-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 20, "run_id": 51167773594}
+{"artifact_id": 17594081271, "created_at": "2026-12-22T21:01:45Z", "name": "mqc-reports-cases-p0-replay-grok-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 20, "run_id": 51167773356}
+{"artifact_id": 17593771880, "created_at": "2026-12-22T21:03:09Z", "name": "mqc-reports-cases-p1-replay-grok-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 6, "run_id": 51167773356}
+{"artifact_id": 17593168195, "created_at": "2026-12-22T21:00:48Z", "name": "mqc-reports-cases-p0-replay-openai-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 20, "run_id": 51167773099}
+{"artifact_id": 17593108994, "created_at": "2026-12-22T21:04:49Z", "name": "mqc-reports-cases-p2_p4-replay-grok-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 70, "run_id": 51167773356}
+{"artifact_id": 17592759533, "created_at": "2026-12-22T21:04:10Z", "name": "mqc-reports-cases-p2_p4-replay-gemini-ubuntu-26.04", "repo": "apolskiy/AP-Model-QC", "results": 70, "run_id": 51167773594}
